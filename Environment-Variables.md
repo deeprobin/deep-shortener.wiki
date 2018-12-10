@@ -18,3 +18,8 @@ $ PORT=80 TRUST_PROXY="false" npm start
 **TRUST_PROXY** (string) default: "false"
 > The environment variable TRUST_PROXY defines whether you should trust the proxy.
 > If you like to use a reverse proxy like nginx, you should set this to "true"
+
+***
+
+**DB_PATH** (string) default: "PROJECT-DIR/data"
+> The environment variable DB_PATH defines, where the database and logs are saved
